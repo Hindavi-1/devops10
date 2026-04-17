@@ -1,10 +1,13 @@
 package com.example;
 
-/**
- * Hello world!
- */
 public class App {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        int x = 10 / 0; // Bug
+
+        if (true) { // Code smell
+            System.out.println("Hello");
+        }
+
+        String password = "12345"; // Vulnerability
     }
 }
